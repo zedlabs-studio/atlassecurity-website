@@ -14,6 +14,7 @@ import Hero from '@/components/Hero'
 import { MagneticButton } from '@/components/MagneticButton'
 import { CoverageStrip } from '@/components/CoverageStrip'
 import { WhyChooseUs } from '@/components/WhyChooseUs'
+import { CommunitySponsorshipSection } from '@/components/CommunitySponsorshipSection'
 import { TestimonialsSection } from '@/components/TestimonialsSection'
 
 function Counter({ target, suffix = '' }: { target: number; suffix?: string }) {
@@ -46,6 +47,7 @@ export default function HomePageClient() {
       <IndustriesSection />
       <CoverageStrip />
       <WhyChooseUs />
+      <CommunitySponsorshipSection />
       <TestimonialsSection />
       <BlogTeaser />
       <CTABanner />
