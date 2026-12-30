@@ -41,13 +41,13 @@ export default function HomePageClient() {
   return (
     <main className="overflow-x-hidden">
       <Hero />
+      <CommunitySponsorshipSection />
       <CredibilityAndQuoteSection />
       <ServicesSection />
       <EngagementProcessSection />
       <IndustriesSection />
       <CoverageStrip />
       <WhyChooseUs />
-      <CommunitySponsorshipSection />
       <TestimonialsSection />
       <BlogTeaser />
       <CTABanner />

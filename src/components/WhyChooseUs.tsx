@@ -63,7 +63,7 @@ const accentStats = [
 
 export function WhyChooseUs() {
   return (
-    <section className="bg-white pt-24 pb-12 lg:pb-14">
+    <section className="bg-white py-24">
       <div className="container mx-auto px-6 lg:px-16">
         <div className="flex flex-col lg:flex-row gap-16 xl:gap-24 items-center">
 
